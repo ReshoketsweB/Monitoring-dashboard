@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>System Monitoring Dashboard</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#0f172a;
+color:white;
+text-align:center;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+margin:20px;
+border-radius:10px;
+display:inline-block;
+width:200px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>System Monitoring Dashboard</h1>
+
+<div class="card">
+<h2>CPU Usage</h2>
+<p id="cpu">Loading...</p>
+</div>
+
+<div class="card">
+<h2>Memory Usage</h2>
+<p id="memory">Loading...</p>
+</div>
+
+<div class="card">
+<h2>Disk Usage</h2>
+<p id="disk">Loading...</p>
+</div>
+
+<script>
+
+function randomUsage(){
+return Math.floor(Math.random()*100) + "%";
+}
+
+setInterval(()=>{
+
+document.getElementById("cpu").innerText=randomUsage();
+document.getElementById("memory").innerText=randomUsage();
+document.getElementById("disk").innerText=randomUsage();
+
+},2000);
+
+</script>
+
+</body>
+</html>
